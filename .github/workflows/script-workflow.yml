@@ -27,14 +27,14 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y shellcheck
 
       - name: Run ShellCheck on the script
-        run: shellcheck script/my-script.sh
+        run: shellcheck scripts/my-script.sh
 
       # SECURITY STAGE
       - name: Install Flawfinder (SAST Tool)
         run: sudo apt-get install -y flawfinder
 
       - name: Run Flawfinder security scan on script
-        run: flawfinder script/my-script.sh
+        run: flawfinder scripts/my-script.sh
 
       # TESTING STAGE
       - name: Show test message
